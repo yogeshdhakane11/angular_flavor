@@ -52,6 +52,62 @@
               "extractLicenses": false,
               "sourceMap": true,
               "namedChunks": true
+            },
+            "partner1": {
+              "outputPath": "dist/patner1",
+              "fileReplacements": [
+                {
+                  "replace": "flavor/app_info.ts",
+                  "with": "flavor/patner1/app_info.ts"
+                }
+              ],
+              "styles": [
+                  "flavor/patner1/styles.css"
+              ],
+              "optimization": true,
+              "outputHashing": "all"
+            },
+            "partner2": {
+              "outputPath": "dist/patner2",
+              "fileReplacements": [
+                {
+                  "replace": "flavor/app_info.ts",
+                  "with": "flavor/patner2/app_info.ts"
+                }
+              ],
+              "styles": [
+                  "flavor/patner2/styles.css"
+              ],
+              "optimization": true,
+              "outputHashing": "all"
+            },
+            "partner3": {
+              "outputPath": "dist/patner3",
+              "fileReplacements": [
+                {
+                  "replace": "flavor/app_info.ts",
+                  "with": "flavor/patner3/app_info.ts"
+                }
+              ],
+              "styles": [
+                  "flavor/patner3/styles.css"
+              ],
+              "optimization": true,
+              "outputHashing": "all"
+            },
+            "partner4": {
+              "outputPath": "dist/patner4",
+              "fileReplacements": [
+                {
+                  "replace": "flavor/app_info.ts",
+                  "with": "flavor/patner4/app_info.ts"
+                }
+              ],
+              "styles": [
+                  "flavor/patner4/styles.css"
+              ],
+              "optimization": true,
+              "outputHashing": "all"
             }
           },
           "defaultConfiguration": "production"
@@ -64,6 +120,18 @@
             },
             "development": {
               "browserTarget": "angular_flavor:build:development"
+            },
+            "partner1": {
+              "browserTarget": "angular_flavor:build:partner1"
+            },
+            "partner2": {
+              "browserTarget": "angular_flavor:build:partner2"
+            },
+            "partner3": {
+              "browserTarget": "angular_flavor:build:partner3"
+            },
+            "partner4": {
+              "browserTarget": "angular_flavor:build:partner4"
             }
           },
           "defaultConfiguration": "development"

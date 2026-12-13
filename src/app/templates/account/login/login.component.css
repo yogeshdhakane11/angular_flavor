@@ -1,0 +1,142 @@
+.login-page {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+    background: var(--light-blue);
+    box-sizing: border-box;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background: var(--white-color);
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+/* Logo and Brand */
+.login-brand {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.login-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+.login-brand h2 {
+    color: var(--site-main-color);
+    font-size: 23px;
+    font-weight: 700;
+    margin: 5px 0;
+}
+
+.login-brand p {
+    color: var(--site-sub_main-color);
+    font-size: 17px;
+    font-weight: 600;
+    margin: 8px 0 4px;
+}
+
+.login-brand span {
+    color: #888888;
+    font-size: 13px;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--site-sub_main-color);
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 46px;
+    padding: 0 13px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: var(--white-color);
+}
+
+.form-group input:focus {
+    border-color: var(--site-main-color);
+    box-shadow: 0 0 0 2px var(--light-blue);
+}
+
+.form-group input::placeholder {
+    color: #999999;
+}
+
+/* Login Button */
+.login-submit {
+    width: 100%;
+    height: 46px;
+    background: var(--site-main-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-submit:hover {
+    filter: brightness(0.88);
+}
+
+/* Register Link */
+.register-link {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 13px;
+    color: var(--site-sub_main-color);
+}
+
+.register-link a {
+    color: var(--site-main-color);
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 3px;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .login-page {
+        padding: 20px 12px;
+    }
+
+    .login-card {
+        padding: 25px 20px;
+    }
+
+    .login-logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    .login-brand h2 {
+        font-size: 21px;
+    }
+}

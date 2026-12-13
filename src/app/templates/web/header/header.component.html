@@ -1,0 +1,23 @@
+<header class="main-header">
+  <div class="header-container">
+    <!-- Application Logo and Name -->
+    <a routerLink="/" class="brand">
+      <img [src]="SITE_LOGO" [alt]="App_Name + ' Logo'" class="brand-logo">
+      <span class="brand-name">
+        {{ App_Name }}
+      </span>
+    </a>
+    <!-- Header Actions -->
+    <div class="header-actions">
+      <!-- Mobile Number -->
+      <a [href]="'tel:' + SITE_MOBILE" class="mobile-number">
+        <span class="phone-icon">☎</span>
+        {{ SITE_MOBILE }}
+      </a>
+      <!-- Login -->
+      <a routerLink="/account/login" class="login-button">
+        Login
+      </a>
+    </div>
+  </div>
+</header>

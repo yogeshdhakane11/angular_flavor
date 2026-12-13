@@ -1,0 +1,47 @@
+<div class="register-page">
+
+    <div class="register-card">
+
+        <!-- Logo and App Name -->
+        <div class="register-brand">
+            <img [src]="SITE_LOGO" [alt]="App_Name + ' Logo'" class="register-logo">
+
+            <h2>{{ App_Name }}</h2>
+            <p>Create your account</p>
+        </div>
+
+        <!-- Register Form -->
+        <form (submit)="onSubmit($event)">
+
+            <div class="form-group">
+                <label for="mobile">Mobile Number</label>
+                <input type="tel" id="mobile" name="mobile" placeholder="Enter mobile number" maxlength="14"
+                    autocomplete="tel" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter email address" autocomplete="email"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create password" minlength="8"
+                    autocomplete="new-password" required>
+            </div>
+
+            <button type="submit" class="register-button">
+                Register
+            </button>
+
+        </form>
+
+        <div class="login-link">
+            Already have an account?
+            <a routerLink="/account/login">Login</a>
+        </div>
+
+    </div>
+
+</div>

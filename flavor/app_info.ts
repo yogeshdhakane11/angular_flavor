@@ -1,0 +1,1 @@
+export * from './patner1/app_info';

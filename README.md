@@ -1,27 +1,25 @@
 # AngularFlavor
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.2.11.
+This project was generated with [Angular CLI] version 15.2.11.
 
-## Development server
+ng generate service servises/auth
+ng generate component templates/web
+ng g m templates/web/web-base
+ng g c templates/web/web-base --skip-tests
+ng generate guard guards/auth
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+npx ng cache clean
 
-## Code scaffolding
+ng serve --configuration=partner1
+ng serve --configuration=partner2
+ng serve --configuration=partner3
+ng serve --configuration=partner4
+npm run start:all
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+ng build --configuration=partner1
+ng build --configuration=partner2
+ng build --configuration=partner3
+ng build --configuration=partner4
+npm run build:all
 
-## Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+npm install --save-dev concurrently

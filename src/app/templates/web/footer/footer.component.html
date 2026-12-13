@@ -1,0 +1,26 @@
+<footer class="main-footer">
+  <div class="footer-container">
+
+    <div class="footer-brand">
+      <h3>{{ Footer_name }}</h3>
+      <p>Simple, secure and easy application management.</p>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>
+        Mobile:
+        <a [href]="'tel:' + SITE_MOBILE">{{ SITE_MOBILE }}</a>
+      </p>
+      <p>
+        Email:
+        <a [href]="'mailto:' + SITE_EMAIL">{{ SITE_EMAIL }}</a>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    Copyright © 2026 {{ App_Name }}. All Rights Reserved.
+  </div>
+</footer>

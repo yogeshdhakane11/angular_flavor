@@ -1,0 +1,12 @@
+html,
+body {
+    height: 100%;
+    background-color: #ffffff;
+}
+
+:root {
+    --site-main-color: #E65100;
+    --site-sub_main-color: #212121;
+    --light-blue: #FFF3E0;
+    --white-color: #FFFFFF;
+}
